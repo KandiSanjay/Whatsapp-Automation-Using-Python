@@ -99,7 +99,8 @@ tk.mainloop()
 ## So this is how the GUI applicaton looks like
 
 ### Landing Page
-<img width="351" alt="image 1" src="https://user-images.githubusercontent.com/122635878/218301094-2a6d29f0-252e-4e18-a01e-0b748c79175f.png">
+<img width="351" height="173" alt="!st Image" src="https://github.com/user-attachments/assets/95f65173-f071-405a-9490-2e34720fe54e" />
+
 
 #### Entering details
 
@@ -107,6 +108,6 @@ tk.mainloop()
 ##### Enter your message 
 ##### Enter at which hours and minutes the message need to be sent 
 ##### And press the send message button 
-<img width="351" alt="image 2" src="https://user-images.githubusercontent.com/122635878/218301297-6285df91-9654-4b86-ac91-cb7e7726a9fb.png">
+<img width="351" height="150" alt="2nd Image" src="https://github.com/user-attachments/assets/00853e88-676e-433d-ac71-b69bd7306388" />
 
-### And boom whatsapp will automatically opens the browser and sends whatsapp message through whatsapp web
+### And boom whatsapp will automatically open the browser and sends whatsapp message through whatsapp web
